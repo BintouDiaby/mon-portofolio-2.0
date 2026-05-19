@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nabintou Diaby — Designer UX/UI & Développeuse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Playwrite+AR+Guides&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <div class="nav-avatar">ND</div>
+            <div>
+                <span class="nav-name">Nabintou Diaby</span>
+                <span class="nav-subtitle">Personnelle</span>
+            </div>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">À Propos</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#projects-live">Projets</a></li>
+        </ul>
+        <a href="#contact" class="btn-talk">Contactez-moi ✈</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <div class="hero-blob"></div>
+        <div class="hero-blob hero-blob-2"></div>
+
+        <div class="hero-content" data-animate="slide-left">
+            <p class="hero-greeting">Bonjour, bienvenue 👋</p>
+            <h1 class="hero-title">
+                Je suis <span class="highlight">Nabintou Diaby</span><br>
+                Designer UX/UI —<br>
+                Développeuse Front-End
+            </h1>
+            <div class="hero-cta">
+                <a href="mailto:Bdby0706@gmail.com" class="btn-primary">
+                    <i class="fas fa-paper-plane"></i> Embauchez-moi
+                </a>
+                <a href="#portfolio" class="btn-link">Voir le Portfolio →</a>
+            </div>
+            <div class="social-links">
+                <span>Suivez-moi :</span>
+                <a href="https://github.com/BintouDiaby" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" title="Dribbble"><i class="fab fa-dribbble"></i></a>
+                <a href="#" title="Behance"><i class="fab fa-behance"></i></a>
+            </div>
+        </div>
+
+        <div class="hero-image" data-animate="slide-right">
+            <div class="image-wrapper">
+                <!-- Orbit path ring -->
+                <div class="orbit-ring"></div>
+
+                <!-- Orbiting bubbles -->
+                <div class="bubbles-orbit">
+                    <span class="bubble b1" title="Figma"><i class="fab fa-figma"></i></span>
+                    <span class="bubble b2" title="JavaScript"><i class="fab fa-js"></i></span>
+                    <span class="bubble b3" title="HTML5"><i class="fab fa-html5"></i></span>
+                    <span class="bubble b4" title="CSS3"><i class="fab fa-css3-alt"></i></span>
+                    <span class="bubble b5" title="Python"><i class="fab fa-python"></i></span>
+                    <span class="bubble b6" title="Mobile / Flutter"><i class="fas fa-mobile-screen-button"></i></span>
+                </div>
+
+                <!-- Profile photo -->
+                <div class="profile-circle">
+                    <!-- Remplacez par : <img src="photo.jpg" alt="Nabintou Diaby"> -->
+                    <span>ND</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="services">
+        <h2 class="section-title" data-animate="slide-up">Ce que je fais</h2>
+        <p class="section-desc" data-animate="slide-up" data-delay="100">
+            Passionnée par la création d'expériences digitales modernes, je combine
+            design et développement pour concevoir des produits intuitifs et performants.
+        </p>
+        <div class="services-grid">
+            <div class="service-card" data-animate="slide-up" data-delay="0">
+                <div class="service-icon"><i class="fas fa-pen-nib"></i></div>
+                <div class="service-info">
+                    <h3>Design UI/UX</h3>
+                    <p>Conception de maquettes web et mobile avec Figma, centrées sur l'expérience utilisateur.</p>
+                </div>
+                <a href="#portfolio" class="service-arrow"><i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="service-card" data-animate="slide-up" data-delay="100">
+                <div class="service-icon"><i class="fas fa-code"></i></div>
+                <div class="service-info">
+                    <h3>Développement Front-End</h3>
+                    <p>Intégration d'interfaces modernes avec HTML, CSS et JavaScript — responsive et optimisé.</p>
+                </div>
+                <a href="#portfolio" class="service-arrow"><i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="service-card" data-animate="slide-up" data-delay="200">
+                <div class="service-icon"><i class="fas fa-mobile-screen-button"></i></div>
+                <div class="service-info">
+                    <h3>Développement Mobile</h3>
+                    <p>Création d'applications cross-platform avec Flutter/Dart, ergonomiques et performantes.</p>
+                </div>
+                <a href="#portfolio" class="service-arrow"><i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="service-card" data-animate="slide-up" data-delay="300">
+                <div class="service-icon"><i class="fas fa-bullhorn"></i></div>
+                <div class="service-info">
+                    <h3>Marketing Digital</h3>
+                    <p>Création de supports visuels et gestion de la présence digitale des entreprises.</p>
+                </div>
+                <a href="#contact" class="service-arrow"><i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJETS EN LIGNE ===== -->
+    <section class="projects-live-section" id="projects-live">
+        <h2 class="section-title" data-animate="slide-up">Projets en Ligne</h2>
+        <p class="section-desc" data-animate="slide-up" data-delay="100">
+            Applications et sites web hébergés, accessibles directement dans le navigateur.
+        </p>
+        <div class="projects-live-grid">
+
+            <div class="project-live-card" data-animate="slide-left" data-delay="0">
+                <div class="plc-header thumb-purple">
+                    <i class="fas fa-user-circle"></i>
+                    <span class="live-badge"><i class="fas fa-circle"></i> Live</span>
+                </div>
+                <div class="plc-body">
+                    <h3>Portfolio Personnel</h3>
+                    <p>Site portfolio présentant mes compétences, services et projets. Conçu avec HTML, CSS et JavaScript.</p>
+                    <div class="tags">
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Design</span>
+                    </div>
+                </div>
+                <div class="plc-footer">
+                    <a href="https://bintoudiaby.github.io" target="_blank" rel="noopener" class="btn-live">
+                        <i class="fas fa-external-link-alt"></i> Voir le site
+                    </a>
+                    <a href="https://github.com/BintouDiaby" target="_blank" rel="noopener" class="btn-code">
+                        <i class="fab fa-github"></i> Code
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-live-card" data-animate="slide-up" data-delay="100">
+                <div class="plc-header thumb-blue">
+                    <i class="fas fa-list-check"></i>
+                    <span class="live-badge"><i class="fas fa-circle"></i> Live</span>
+                </div>
+                <div class="plc-body">
+                    <h3>Task Manager App</h3>
+                    <p>Application web de gestion de tâches avec tableaux Kanban, priorités et filtres dynamiques.</p>
+                    <div class="tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">LocalStorage</span>
+                    </div>
+                </div>
+                <div class="plc-footer">
+                    <a href="https://task-manager-gold-nine-20.vercel.app/" target="_blank" rel="noopener" class="btn-live">
+                        <i class="fas fa-external-link-alt"></i> Voir le site
+                    </a>
+                    <a href="https://github.com/BintouDiaby/Task-manager" target="_blank" rel="noopener" class="btn-code">
+                        <i class="fab fa-github"></i> Code
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-live-card" data-animate="slide-right" data-delay="200">
+                <div class="plc-header thumb-orange">
+                    <i class="fas fa-utensils"></i>
+                    <span class="live-badge"><i class="fas fa-circle"></i> Live</span>
+                </div>
+                <div class="plc-body">
+                    <h3>Texas Meal</h3>
+                    <p>Landing page d'un restaurant mexicain à Abidjan — animation SVG parallaxe, thème Tex-Mex chaleureux.</p>
+                    <div class="tags">
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">SVG Animation</span>
+                    </div>
+                </div>
+                <div class="plc-footer">
+                    <a href="https://texas-meal.vercel.app/" target="_blank" rel="noopener" class="btn-live">
+                        <i class="fas fa-external-link-alt"></i> Voir le site
+                    </a>
+                    <a href="https://github.com/BintouDiaby/Texas-meal" target="_blank" rel="noopener" class="btn-code">
+                        <i class="fab fa-github"></i> Code
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-live-card" data-animate="slide-up" data-delay="300">
+                <div class="plc-header thumb-green">
+                    <i class="fas fa-cloud-sun"></i>
+                    <span class="live-badge coming"><i class="fas fa-clock"></i> Bientôt</span>
+                </div>
+                <div class="plc-body">
+                    <h3>Weather App Flutter</h3>
+                    <p>Application mobile météo cross-platform avec géolocalisation et données en temps réel via API.</p>
+                    <div class="tags">
+                        <span class="tag">Flutter</span>
+                        <span class="tag">Dart</span>
+                        <span class="tag">API REST</span>
+                    </div>
+                </div>
+                <div class="plc-footer">
+                    <a href="https://github.com/BintouDiaby" target="_blank" rel="noopener" class="btn-live disabled">
+                        <i class="fas fa-external-link-alt"></i> En cours
+                    </a>
+                    <a href="https://github.com/BintouDiaby" target="_blank" rel="noopener" class="btn-code">
+                        <i class="fab fa-github"></i> Code
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-live-card" data-animate="slide-left" data-delay="400">
+                <div class="plc-header thumb-orange">
+                    <i class="fas fa-building-columns"></i>
+                    <span class="live-badge"><i class="fas fa-circle"></i> Live</span>
+                </div>
+                <div class="plc-body">
+                    <h3>Gestion de Chantiers</h3>
+                    <p>Solution web de suivi et gestion des chantiers — développée lors du stage Abeja Kings.</p>
+                    <div class="tags">
+                        <span class="tag">HTML/CSS/JS</span>
+                        <span class="tag">Django</span>
+                        <span class="tag">Python</span>
+                    </div>
+                </div>
+                <div class="plc-footer">
+                    <a href="https://github.com/BintouDiaby" target="_blank" rel="noopener" class="btn-live">
+                        <i class="fas fa-external-link-alt"></i> Voir le site
+                    </a>
+                    <a href="https://github.com/BintouDiaby" target="_blank" rel="noopener" class="btn-code">
+                        <i class="fab fa-github"></i> Code
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== PORTFOLIO ===== -->
+    <section class="portfolio-section" id="portfolio">
+        <h2 class="section-title" data-animate="slide-up">Mon Portfolio</h2>
+        <p class="section-desc" data-animate="slide-up" data-delay="100">Expériences professionnelles et projets réalisés.</p>
+        <div class="portfolio-grid">
+            <div class="portfolio-card" data-animate="slide-left">
+                <div class="portfolio-thumb thumb-purple">
+                    <i class="fas fa-palette"></i>
+                    <span>SGR Technologies</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>SGR Technologies</h3>
+                    <p>Designer Graphiste — Conception de maquettes web et supports visuels pour l'entreprise.</p>
+                    <div class="tags">
+                        <span class="tag">Figma</span>
+                        <span class="tag">UI Design</span>
+                        <span class="tag">Graphisme</span>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-card" data-animate="slide-up" data-delay="100">
+                <div class="portfolio-thumb thumb-blue">
+                    <i class="fas fa-laptop-code"></i>
+                    <span>Smart Data System</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Smart Data System</h3>
+                    <p>Dev Front-End & Designer — Maquettes et intégration d'interfaces modernes avec HTML, CSS, JS.</p>
+                    <div class="tags">
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Design</span>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-card" data-animate="slide-right">
+                <div class="portfolio-thumb thumb-green">
+                    <i class="fas fa-building-columns"></i>
+                    <span>Abeja Kings</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Abeja Kings</h3>
+                    <p>Stage 6 mois — Site web, app de gestion de chantiers et marketing digital.</p>
+                    <div class="tags">
+                        <span class="tag">Full Stack</span>
+                        <span class="tag">Marketing</span>
+                        <span class="tag">Gestion</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about-section" id="about">
+        <h2 class="section-title" data-animate="slide-up">À Propos de Moi</h2>
+        <div class="about-card" data-animate="scale-in">
+            <div class="about-header">
+                <div class="about-avatar-box"><span>ND</span></div>
+                <div>
+                    <strong>Nabintou Diaby</strong>
+                    <span>Designer UX/UI Junior · Développeuse Front-End</span>
+                    <span class="location"><i class="fas fa-location-dot"></i> Abidjan, Côte d'Ivoire</span>
+                </div>
+            </div>
+            <p class="about-bio">
+                Étudiante en 3ème année de Licence en Informatique, spécialité Génie Logiciel à l'Institut Ivoirien de Technologie.
+                Passionnée par le développement web et mobile ainsi que le design d'interfaces modernes, je conçois des solutions
+                intuitives centrées sur l'expérience utilisateur. Maîtrisant Flutter, Python, JavaScript et Django, je suis
+                créative, rigoureuse et motivée à contribuer à des projets innovants.
+            </p>
+            <div class="skills-grid">
+                <div class="skill-item" data-animate="pop-in" data-delay="0"><i class="fas fa-pencil-ruler"></i><span>Figma / Design Web</span></div>
+                <div class="skill-item" data-animate="pop-in" data-delay="60"><i class="fab fa-js"></i><span>JavaScript</span></div>
+                <div class="skill-item" data-animate="pop-in" data-delay="120"><i class="fab fa-html5"></i><span>HTML / CSS</span></div>
+                <div class="skill-item" data-animate="pop-in" data-delay="180"><i class="fas fa-mobile-alt"></i><span>Flutter / Dart</span></div>
+                <div class="skill-item" data-animate="pop-in" data-delay="240"><i class="fab fa-python"></i><span>Python / Django</span></div>
+                <div class="skill-item" data-animate="pop-in" data-delay="300"><i class="fas fa-chart-line"></i><span>Marketing Digital</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta-section" id="contact">
+        <div class="cta-left" data-animate="slide-left">
+            <h2>Vous souhaitez créer<br>de beaux produits ?</h2>
+            <a href="mailto:Bdby0706@gmail.com" class="btn-primary">
+                <i class="fas fa-paper-plane"></i> Embauchez-moi
+            </a>
+        </div>
+        <div class="cta-right" data-animate="slide-right">
+            <p>Aidez-moi à être plus enthousiaste dans le développement de vos idées.</p>
+            <div class="cta-socials">
+                <span>Suivez-moi :</span>
+                <a href="https://github.com/BintouDiaby" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-dribbble"></i></a>
+                <a href="#"><i class="fab fa-behance"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-brand">
+            <div class="nav-avatar small">ND</div>
+            <div>
+                <span class="nav-name">Nabintou Diaby</span>
+                <span class="nav-subtitle">Personnelle</span>
+            </div>
+        </div>
+        <ul class="footer-links">
+            <li><a href="#about">À Propos</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#projects-live">Projets</a></li>
+        </ul>
+        <p class="footer-copy">Copyright © 2026 — Nabintou Diaby</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
